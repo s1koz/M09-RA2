@@ -1,7 +1,7 @@
 public class Fil extends Thread {
-    private String nombre;
-    private int limite;
-    private int delay;
+    private static String nombre;
+    private static int limite;
+    private static int delay;
     
     public Fil(String nombre, int prioridad, int limite, int delay) {
         this.nombre = nombre;
